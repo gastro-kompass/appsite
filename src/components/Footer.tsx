@@ -128,7 +128,7 @@ export default function Footer() {
           style={{ borderColor: '#e2e8cc' }}
         >
           <p className="text-xs" style={{ color: '#9aaa7a' }}>
-            Betreuung durch{' '}
+            {/* Betreuung durch{' '}
             <a
               href="https://rankskipper.com"
               target="_blank"
@@ -136,7 +136,7 @@ export default function Footer() {
               className="hover:underline font-semibold text-[#9DC40E]"
             >
               Rankskipper
-            </a>
+            </a> */}
           </p>
           <div className="flex gap-5">
             <Link
